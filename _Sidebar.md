@@ -11,5 +11,3 @@
  
  
 ![open folder logo](https://github.com/gillesgg/docsample/wiki/images/openwhite.png "open logo")
-
-https://github.com/gillesgg/docsample/wiki/images/openwhite.png
