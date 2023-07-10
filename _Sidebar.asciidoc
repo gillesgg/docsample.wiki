@@ -10,3 +10,14 @@
 . link:./sample2.2[Subitem 3]
 . link:./subitem4[Subitem 4]
 ====
+
+_Text_
+
+* Item 1
++
+Continuation text for the previous list item.
+
+* Item 2
+** Item 2a
+
+* Item 3
