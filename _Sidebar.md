@@ -8,3 +8,6 @@
 [folder1]: https://github.com/gillesgg/docsample/wiki/sample1
 [folder2]: https://github.com/gillesgg/docsample/wiki/sample2
 [folder2.2]: https://github.com/gillesgg/docsample/wiki/sample2.2
+ 
+ 
+![MarineGEO circle logo](/images/open.png "MarineGEO logo")
