@@ -10,4 +10,4 @@
 [folder2.2]: https://github.com/gillesgg/docsample/wiki/sample2.2
  
  
-![MarineGEO circle logo](https://raw.githubusercontent.com/wiki/gillesgg/docsample/images/open.png "MarineGEO logo")
+![MarineGEO circle logo](https://raw.githubusercontent.com/wiki/gillesgg/docsample/images/open-white.png "MarineGEO logo")
