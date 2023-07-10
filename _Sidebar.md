@@ -11,3 +11,5 @@
  
  
 ![MarineGEO circle logo](https://raw.githubusercontent.com/wiki/gillesgg/docsample/images/open-white.png "MarineGEO logo")
+
+https://github.com/gillesgg/docsample/wiki/gillesgg/docsample/images/open-white.png
